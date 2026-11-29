@@ -1116,6 +1116,43 @@
     :root[data-theme="dark"] .bg-drone-frame { background-color: #23384A; }
     :root[data-theme="dark"] img { filter: brightness(0.95); }
 
+    /* 모바일 세로: 헤더 제목이 잘리지 않게 두 줄 허용 */
+    body.mobile-ui-mode h1.truncate {
+      white-space: normal;
+      overflow: visible;
+      text-overflow: clip;
+      line-height: 1.25;
+    }
+
+    /* 휴대폰 가로 (높이 500px 이하): 430px 세로 기둥을 넓히고, 고정 바가 화면 높이를 덜 차지하게 */
+    @media (orientation: landscape) and (max-height: 500px) {
+      body.mobile-ui-mode {
+        padding: 0.45rem max(0.6rem, env(safe-area-inset-right, 0px)) calc(3.3rem + env(safe-area-inset-bottom, 0px)) max(0.6rem, env(safe-area-inset-left, 0px));
+      }
+      body.mobile-ui-mode .app-shell-container { max-width: 780px !important; }
+      body.mobile-ui-mode .mobile-only-dock { position: static; }
+      body.mobile-ui-mode .mobile-bottom-nav {
+        max-width: 780px;
+        padding: 0.2rem 0.5rem calc(0.2rem + env(safe-area-inset-bottom, 0px));
+      }
+      body.mobile-ui-mode .mobile-tab-btn {
+        flex-direction: row;
+        gap: 4px;
+        padding: 0.25rem 0.2rem;
+        min-height: 36px;
+      }
+      body.mobile-ui-mode .header-quick-links { grid-template-columns: repeat(7, minmax(0, 1fr)) !important; }
+      body.mobile-ui-mode .header-quick-links > .site-link-btn:last-child:nth-child(3n+1) { grid-column: auto; }
+    }
+
+    /* 터치 기기 공통 (가로로 돌려 PC 화면이 나와도 적용): 입력칸 16px(iOS 확대 방지), 손가락 크기 터치 영역 */
+    @media (hover: none) and (pointer: coarse) {
+      input[type="text"], input[type="number"], input[type="date"], input[type="url"], select { font-size: 16px; }
+      button.ui-tag, .ui-btn, .site-link-btn, .trickcal-dropdown-trigger { min-height: 36px; }
+      .ui-checkbox { width: 1.3rem; height: 1.3rem; }
+      a.underline, button.underline { display: inline-block; padding: 8px 4px; margin: -8px -4px; }
+    }
+
     /* 요약 뷰(compact-mode)에서 부연 설명을 숨기는 보조 클래스 (flex 레이아웃을 건드리지 않음) */
     .compact-only { display: none; }
     body.compact-mode .compact-hide { display: none !important; }
