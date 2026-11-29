@@ -7,7 +7,16 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="엘리아스 브리핑" />
   <meta name="mobile-web-app-capable" content="yes" />
-  <meta name="theme-color" content="#E8F0E4" />
+  <meta name="theme-color" content="#EFECE3" />
+  <script>
+    // 저장된 테마(light/dark)가 없으면 기기 설정을 따름
+    (function () {
+      var saved = null;
+      try { saved = localStorage.getItem('trickcal_theme'); } catch (e) {}
+      var dark = saved ? saved === 'dark' : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+    })();
+  </script>
   <meta name="referrer" content="no-referrer" />
   <link id="dynamicFaviconLink" rel="icon" type="image/webp" href="data:," />
   <link id="dynamicAppleTouchIconLink" rel="apple-touch-icon" href="data:," />
@@ -871,117 +880,241 @@
     }
 
     /* =====================================================================
-       v1.7 정돈 테마 — 크림·초록 톤은 유지, 두꺼운 테두리·딱딱한 그림자를 걷어내고
-       얇은 선 + 부드러운 그림자 + 여백 중심으로 정리 (아래 규칙이 위 기본값을 덮어씀)
+       v1.8 테마 — 크림·초록 게임풍 유지. 카드/칸/버튼이 서로 구분되도록 선·면 대비를 단계화하고,
+       모든 색을 변수로 묶어 다크 모드(시스템 설정 또는 상단 토글)를 지원 (아래 규칙이 위 기본값을 덮어씀)
        ===================================================================== */
     :root {
-      --bg-main: #F3F1EA;
-      --bg-card: #FFFEFB;
-      --bg-sub: #F8F6F0;
-      --line-dark: #CFC6B8;
-      --line-soft: #E8E2D7;
+      color-scheme: light;
+      --bg-main: #EFECE3;
+      --bg-card: #FFFEFA;
+      --bg-sub: #F5F1E8;
+      --bg-white: #FFFFFF;
+      --bg-done: #E9E5DB;
+      --line-card: #DDD4C6;
+      --line-soft: #E6DED1;
+      --line-dark: #BDB1A0;
       --line-strong: #8C7E6E;
+      --btn-bg: #FFFFFF;
+      --btn-bd: #BDB1A0;
+      --btn-hover: #F7F3EA;
+      --field-bg: #FFFFFF;
       --accent-green: #3E9A5E;
       --accent-green-hover: #34864F;
       --text-main: #2A2420;
-      --text-muted: #7A7068;
-      --shadow-card: 0 1px 2px rgba(60, 45, 30, 0.04), 0 8px 24px -12px rgba(60, 45, 30, 0.14);
-      --shadow-soft: 0 1px 2px rgba(60, 45, 30, 0.06);
+      --text-muted: #73695F;
+      --c-green-accent: #3E9A5E;
+      --c-green-dark: #1F6B3A;
+      --c-amber-dark: #A65A0B;
+      --c-amber-deep: #8A4410;
+      --c-amber-body: #6E3A12;
+      --c-sky-dark: #1F6A97;
+      --c-red-dark: #B02A22;
+      --c-accent: #2F7D4A;
+      --tag-bg: #F1ECE2; --tag-fg: #5C5149; --tag-bd: #E0D7C8;
+      --tag-active-bg: #E3F2E7; --tag-active-fg: #1F6B3A; --tag-active-bd: #BFE0C9;
+      --tag-urgent-bg: #FDF1DA; --tag-urgent-fg: #8F5206; --tag-urgent-bd: #EFD49E;
+      --tag-danger-bg: #FCE8E6; --tag-danger-fg: #A12C24; --tag-danger-bd: #F0C2BD;
+      --tag-max-bg: #FDE9DA; --tag-max-fg: #9C4410; --tag-max-bd: #F1C49E;
+      --tag-info-bg: #E5F0F8; --tag-info-fg: #245F82; --tag-info-bd: #C2D9E9;
+      --badge-gall-bg: #FEE2E2; --badge-gall-fg: #991B1B;
+      --warn-bg: #FFFCF3; --warn-bd: #EBCF95; --warn-bar: #D9962E;
+      --max-bg: #FFF8EE; --max-bd: #EFBE94; --max-bar: #D96C27;
+      --green-soft-bg: #F1F9F3; --green-soft-bd: #B9DCC4;
+      --amber-soft-bg: #FFF8EB; --amber-soft-bd: #EBD3A2;
+      --dd-hover: #F3EEE4; --dd-selected-bg: #E3F2E7; --dd-selected-fg: #1F5E35;
+      --track: #E6E1D6;
+      --code-bg: #EEE9DF;
+      --shadow-card: 0 1px 2px rgba(60, 45, 30, 0.05), 0 10px 24px -14px rgba(60, 45, 30, 0.22);
+      --shadow-btn: 0 1px 0 rgba(60, 45, 30, 0.10), 0 1px 3px rgba(60, 45, 30, 0.08);
+      --shadow-menu: 0 14px 32px -8px rgba(60, 45, 30, 0.28);
+    }
+
+    :root[data-theme="dark"] {
+      color-scheme: dark;
+      --bg-main: #15171A;
+      --bg-card: #1E2125;
+      --bg-sub: #262A2F;
+      --bg-white: #2A2E34;
+      --bg-done: #22262A;
+      --line-card: #33383F;
+      --line-soft: #343A41;
+      --line-dark: #4A515A;
+      --line-strong: #7D8792;
+      --btn-bg: #2C3137;
+      --btn-bd: #4D555F;
+      --btn-hover: #343A41;
+      --field-bg: #24282D;
+      --accent-green: #3F9E62;
+      --accent-green-hover: #4BB071;
+      --text-main: #ECE7DF;
+      --text-muted: #A39C93;
+      --c-green-accent: #6FCB8E;
+      --c-green-dark: #7DD49A;
+      --c-amber-dark: #F0B45C;
+      --c-amber-deep: #E9A452;
+      --c-amber-body: #E5C79A;
+      --c-sky-dark: #79BEEB;
+      --c-red-dark: #F08A80;
+      --c-accent: #7DD49A;
+      --tag-bg: #2C3137; --tag-fg: #CFC8BE; --tag-bd: #3E454D;
+      --tag-active-bg: #1F3A29; --tag-active-fg: #8EDCA8; --tag-active-bd: #2F5B3F;
+      --tag-urgent-bg: #3A2D16; --tag-urgent-fg: #F2C27A; --tag-urgent-bd: #5C4520;
+      --tag-danger-bg: #3E2220; --tag-danger-fg: #F4A096; --tag-danger-bd: #643330;
+      --tag-max-bg: #3E2716; --tag-max-fg: #F3A86E; --tag-max-bd: #67401F;
+      --tag-info-bg: #1C3140; --tag-info-fg: #8CC8EE; --tag-info-bd: #2D4C62;
+      --badge-gall-bg: #3E2220; --badge-gall-fg: #F4A096;
+      --warn-bg: #24221C; --warn-bd: #4F4325; --warn-bar: #D9A24A;
+      --max-bg: #26201B; --max-bd: #563A24; --max-bar: #E0803F;
+      --green-soft-bg: #1B2A21; --green-soft-bd: #2C4D37;
+      --amber-soft-bg: #2A2419; --amber-soft-bd: #54452A;
+      --dd-hover: #30353C; --dd-selected-bg: #1F3A29; --dd-selected-fg: #8EDCA8;
+      --track: #30353B;
+      --code-bg: #2C3137;
+      --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.35), 0 10px 26px -14px rgba(0, 0, 0, 0.7);
+      --shadow-btn: 0 1px 0 rgba(0, 0, 0, 0.35);
+      --shadow-menu: 0 14px 34px -8px rgba(0, 0, 0, 0.7);
     }
 
     body,
     body.mobile-ui-mode {
       background-color: var(--bg-main);
+      color: var(--text-main);
       line-height: 1.55;
+      transition: background-color 0.2s ease, color 0.2s ease;
     }
 
+    /* 1단계: 카드 (흰 면 + 또렷한 선 + 그림자) */
     .ui-card {
-      border: 1px solid var(--line-soft);
+      background-color: var(--bg-card);
+      border: 1px solid var(--line-card);
       border-radius: 20px;
       box-shadow: var(--shadow-card);
     }
-    .ui-card-warn {
-      background-color: #FFFDF6;
-      border-color: #F0D9A8;
-      box-shadow: var(--shadow-card), inset 3px 0 0 #E0A23B;
-    }
-    .ui-card-max {
-      background-color: #FFFAF1;
-      border-color: #F3C9A4;
-      box-shadow: var(--shadow-card), inset 3px 0 0 #E07A35;
-    }
+    .ui-card-warn { background-color: var(--warn-bg); border-color: var(--warn-bd); box-shadow: var(--shadow-card), inset 3px 0 0 var(--warn-bar); }
+    .ui-card-max { background-color: var(--max-bg); border-color: var(--max-bd); box-shadow: var(--shadow-card), inset 3px 0 0 var(--max-bar); }
 
+    /* 2단계: 카드 안의 칸 (한 톤 어두운 면 + 옅은 선, 그림자 없음) */
     .ui-subbox {
       background-color: var(--bg-sub);
       border: 1px solid var(--line-soft);
       border-radius: 14px;
     }
-    .ui-subbox-hover:hover { background-color: #F2EFE6; }
+    .ui-subbox-hover:hover { background-color: var(--btn-hover); }
 
+    /* 3단계: 버튼·입력칸 (가장 밝은 면 + 진한 선 + 살짝 떠 있는 그림자) */
     .ui-btn {
-      border: 1px solid var(--line-dark);
+      border: 1px solid var(--btn-bd);
       border-radius: 10px;
-      box-shadow: var(--shadow-soft);
+      box-shadow: var(--shadow-btn);
     }
-    .ui-btn:hover { transform: none; box-shadow: 0 2px 6px rgba(60, 45, 30, 0.10); }
+    .ui-btn:hover { transform: translateY(-1px); box-shadow: var(--shadow-btn), 0 3px 8px rgba(60, 45, 30, 0.12); }
     .ui-btn:active { transform: translateY(1px); box-shadow: none; }
-    .ui-btn-primary { border-color: transparent; }
-    .ui-btn-urgent { border-color: transparent; }
-
-    .ui-tag {
-      font-family: inherit;
-      font-weight: 700;
-      border: 1px solid var(--line-soft);
-      background-color: #F1EEE6;
-      color: #5C5149;
-      padding: 2px 9px;
-      font-size: 0.68rem;
-      letter-spacing: -0.01em;
-    }
-    .ui-tag-active { background-color: #E3F2E7; color: #24703F; border-color: #C5E3CF; }
-    .ui-tag-urgent { background-color: #FDF3DE; color: #9A5B07; border-color: #F1D9A6; }
-    .ui-tag-danger { background-color: #FCE9E7; color: #A8322A; border-color: #F2C6C1; }
-    .ui-tag-max { background-color: #FDEBDD; color: #A84A12; border-color: #F3C9A4; }
-    .ui-tag-inferred { background-color: #E6F1F8; color: #2C6A8E; border-color: #C6DDEB; }
+    .ui-btn-neutral, .ui-btn-ghost { background-color: var(--btn-bg); color: var(--text-main); }
+    .ui-btn-neutral:hover, .ui-btn-ghost:hover { background-color: var(--btn-hover); }
+    .ui-btn-primary { background-color: var(--accent-green); border-color: rgba(0, 0, 0, 0.12); color: #FFFFFF; }
+    .ui-btn-primary:hover { background-color: var(--accent-green-hover); }
+    .ui-btn-urgent { border-color: rgba(0, 0, 0, 0.12); }
 
     .site-link-btn {
-      border: 1px solid var(--line-soft);
-      box-shadow: var(--shadow-soft);
+      border: 1px solid var(--btn-bd);
+      box-shadow: var(--shadow-btn);
     }
     @media (min-width: 640px) { .header-quick-links { grid-template-columns: repeat(7, minmax(0, 1fr)); } }
     @media (max-width: 639px) { .header-quick-links > .site-link-btn:last-child:nth-child(3n+1) { grid-column: 1 / -1; } }
-    .site-link-btn:not(.ui-btn-primary):not(.ui-btn-urgent) { background-color: var(--bg-card); }
+    .site-link-btn:not(.ui-btn-primary):not(.ui-btn-urgent) { background-color: var(--btn-bg); color: var(--text-main); }
+    .site-link-btn:not(.ui-btn-primary):not(.ui-btn-urgent):hover { background-color: var(--btn-hover); }
     .site-link-btn:active { box-shadow: none; }
 
     .ui-select,
     .trickcal-dropdown-trigger {
-      border: 1px solid var(--line-dark);
-      background-color: var(--bg-card);
-      box-shadow: none;
+      border: 1px solid var(--btn-bd);
+      background-color: var(--field-bg);
+      color: var(--text-main);
+      box-shadow: var(--shadow-btn);
     }
-    .trickcal-dropdown-trigger { font-weight: 700; color: var(--text-main); }
-    .trickcal-dropdown-trigger:hover { background-color: var(--bg-sub); }
+    .trickcal-dropdown-trigger { font-weight: 700; }
+    .trickcal-dropdown-trigger:hover { background-color: var(--btn-hover); }
+    .trickcal-dropdown-arrow { color: var(--text-muted); }
     .trickcal-dropdown-menu {
-      border: 1px solid var(--line-dark);
-      box-shadow: 0 12px 32px -8px rgba(60, 45, 30, 0.25);
+      background-color: var(--bg-card);
+      border: 1px solid var(--btn-bd);
+      box-shadow: var(--shadow-menu);
     }
-    .trickcal-dropdown-item:hover { background-color: #F3F0E8; }
-    .trickcal-dropdown-item.selected { background-color: #E3F2E7; color: #1F5E35; }
+    .trickcal-dropdown-menu::-webkit-scrollbar-track { background: var(--bg-sub); }
+    .trickcal-dropdown-menu::-webkit-scrollbar-thumb { background: var(--line-strong); }
+    .trickcal-dropdown-item { color: var(--text-main); }
+    .trickcal-dropdown-item:hover { background-color: var(--dd-hover); }
+    .trickcal-dropdown-item.selected { background-color: var(--dd-selected-bg); color: var(--dd-selected-fg); }
     .trickcal-dropdown-icon { width: 18px; height: 18px; font-size: 10px; box-shadow: none; }
 
-    .ui-checkbox { border: 1.5px solid var(--line-strong); border-radius: 5px; }
+    input[type="text"], input[type="number"], input[type="date"], input[type="url"] { color: var(--text-main); }
+
+    .ui-checkbox { border: 1.5px solid var(--line-strong); border-radius: 5px; background-color: var(--field-bg); }
     .ui-checkbox:checked { background-color: var(--accent-green); border-color: var(--accent-green); }
 
-    .ui-progress-track { border: none; background-color: #ECE8DF; height: 8px; }
+    .ui-tag {
+      font-family: inherit;
+      font-weight: 700;
+      border: 1px solid var(--tag-bd);
+      background-color: var(--tag-bg);
+      color: var(--tag-fg);
+      padding: 2px 9px;
+      font-size: 0.68rem;
+      letter-spacing: -0.01em;
+    }
+    button.ui-tag { box-shadow: var(--shadow-btn); background-color: var(--btn-bg); border-color: var(--btn-bd); color: var(--text-main); }
+    button.ui-tag:hover { background-color: var(--btn-hover); }
+    .ui-tag-active, button.ui-tag.ui-tag-active { background-color: var(--tag-active-bg); color: var(--tag-active-fg); border-color: var(--tag-active-bd); }
+    .ui-tag-urgent { background-color: var(--tag-urgent-bg); color: var(--tag-urgent-fg); border-color: var(--tag-urgent-bd); }
+    .ui-tag-danger { background-color: var(--tag-danger-bg); color: var(--tag-danger-fg); border-color: var(--tag-danger-bd); }
+    .ui-tag-max { background-color: var(--tag-max-bg); color: var(--tag-max-fg); border-color: var(--tag-max-bd); }
+    .ui-tag-inferred { background-color: var(--tag-info-bg); color: var(--tag-info-fg); border-color: var(--tag-info-bd); }
 
-    code { background: #EFEBE3; }
+    .ui-progress-track { border: none; background-color: var(--track); height: 8px; }
+
+    /* 색 유틸리티를 변수로 연결 (다크 모드에서 자동 전환) */
+    .text-main { color: var(--text-main); }
+    .text-muted { color: var(--text-muted); }
+    .text-green-accent { color: var(--c-green-accent); }
+    .text-green-dark { color: var(--c-green-dark); }
+    .text-amber-dark { color: var(--c-amber-dark); }
+    .text-amber-deep { color: var(--c-amber-deep); }
+    .text-amber-body { color: var(--c-amber-body); }
+    .text-sky-dark { color: var(--c-sky-dark); }
+    .text-red-dark { color: var(--c-red-dark); }
+    .text-accent { color: var(--c-accent); }
+    .bg-white { background-color: var(--bg-white); }
+    .bg-card { background-color: var(--bg-card); }
     .bg-sub { background-color: var(--bg-sub); }
+    .bg-done { background-color: var(--bg-done); }
+    .bg-green-soft { background-color: var(--green-soft-bg); border-color: var(--green-soft-bd) !important; }
+    .bg-amber-soft { background-color: var(--amber-soft-bg); border-color: var(--amber-soft-bd) !important; }
+    .badge-coupon, .badge-event { background-color: var(--tag-info-bg); color: var(--tag-info-fg); }
+    .badge-event { background-color: var(--tag-urgent-bg); color: var(--tag-urgent-fg); }
+    .badge-maint { background-color: var(--tag-active-bg); color: var(--tag-active-fg); }
+    .badge-gall { background-color: var(--badge-gall-bg); color: var(--badge-gall-fg); }
+    code { background: var(--code-bg); }
+
     .border-t { border-top-color: var(--line-soft); }
     .border-b { border-bottom-color: var(--line-soft); }
     .border { border-color: var(--line-dark); }
     .border-2 { border-width: 1px; border-color: var(--line-dark); }
-    .border-\[\#337b46\] { border-color: #9FCFAF; }
-    .border-\[\#c85219\] { border-color: #EDB58F; }
+    .border-amber { border-color: var(--amber-soft-bd) !important; }
+    .border-\[\#d8e5d2\] { border-color: var(--line-soft); }
+    .border-\[\#337b46\] { border-color: var(--green-soft-bd); }
+    .border-\[\#c85219\] { border-color: var(--max-bd); }
+
+    body.mobile-ui-mode .mobile-bottom-nav {
+      background-color: var(--bg-card);
+      border-color: var(--line-card);
+      border-width: 1px 1px 0 1px;
+      box-shadow: 0 -6px 20px -8px rgba(0, 0, 0, 0.25);
+    }
+    .mobile-tab-btn.active { border-color: transparent; box-shadow: var(--shadow-btn); }
+
+    /* 다크 모드에서 흰 배경 전제로 만든 이미지 틀·토스트 보정 */
+    :root[data-theme="dark"] .bg-drone-frame { background-color: #23384A; }
+    :root[data-theme="dark"] img { filter: brightness(0.95); }
 
     /* 요약 뷰(compact-mode)에서 부연 설명을 숨기는 보조 클래스 (flex 레이아웃을 건드리지 않음) */
     .compact-only { display: none; }
@@ -990,8 +1123,6 @@
     /* 체크 항목 라벨의 괄호 설명: 흐리게 표시하고, 요약 뷰에서는 숨김 */
     .label-detail { color: var(--text-muted); font-weight: 500; }
     body.compact-mode .label-detail { display: none; }
-    .bg-green-soft { background-color: #F3FAF5; border-color: #CFE6D6 !important; }
-    .bg-amber-soft { background-color: #FFF9EE; border-color: #F1DDB4 !important; }
   </style>
 </head>
 <body class="compact-mode">
@@ -1092,6 +1223,16 @@
             title="공식 라운지 최신 공지 및 일정을 즉시 다시 확인합니다"
           >
             🔄 최신 공지 동기화
+          </button>
+          <button
+            id="btnToggleTheme"
+            type="button"
+            onclick="window.trickcalToggleTheme && window.trickcalToggleTheme()"
+            class="ui-tag cursor-pointer shrink-0"
+            title="라이트/다크 모드를 전환합니다 (선택은 이 브라우저에 저장)"
+            aria-label="다크 모드 전환"
+          >
+            🌙 다크
           </button>
         </div>
 
@@ -2259,7 +2400,7 @@
       <span>
         본 위젯은 비영리 팬 제작 보조 도구이며, 사용된 인게임 이미지 및 지식재산권(IP)은 <strong>㈜에피드게임즈(EPID Games)</strong>에 귀속됩니다.
       </span>
-      <span id="footerVersionBadge" class="ui-tag text-[10px]">v1.7</span>
+      <span id="footerVersionBadge" class="ui-tag text-[10px]">v1.8</span>
     </footer>
 
     <!-- [모바일 전용 하단 앱 탭 바] 기본 '전체 한눈에(all)'로 모든 데이터 누락 없이 표시 & 원하는 탭 단독 필터 지원 -->
@@ -6117,6 +6258,38 @@
       initWidgetApp();
     }
     window.addEventListener('load', initWidgetApp);
+  
+    // [테마] 라이트/다크 전환 — 선택은 localStorage, 선택 전에는 기기 설정 변경을 따라감
+    (function () {
+      const root = document.documentElement;
+      const metaTheme = document.querySelector('meta[name="theme-color"]');
+      const btn = document.getElementById('btnToggleTheme');
+      const paint = () => {
+        const dark = root.getAttribute('data-theme') === 'dark';
+        if (btn) btn.textContent = dark ? '☀️ 라이트' : '🌙 다크';
+        if (btn) btn.setAttribute('aria-pressed', dark ? 'true' : 'false');
+        if (metaTheme) metaTheme.setAttribute('content', dark ? '#15171A' : '#EFECE3');
+      };
+      window.trickcalToggleTheme = () => {
+        const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        root.setAttribute('data-theme', next);
+        try { localStorage.setItem('trickcal_theme', next); } catch (e) {}
+        paint();
+      };
+      try {
+        const mq = window.matchMedia('(prefers-color-scheme: dark)');
+        const onChange = (e) => {
+          let saved = null;
+          try { saved = localStorage.getItem('trickcal_theme'); } catch (err) {}
+          if (saved) return;
+          root.setAttribute('data-theme', e.matches ? 'dark' : 'light');
+          paint();
+        };
+        if (mq.addEventListener) mq.addEventListener('change', onChange);
+        else if (mq.addListener) mq.addListener(onChange);
+      } catch (e) {}
+      paint();
+    })();
   </script>
 </body>
 </html>
