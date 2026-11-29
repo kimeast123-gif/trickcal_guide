@@ -1428,6 +1428,22 @@
               <strong class="font-pop text-green-dark shrink-0">+10 / 일</strong>
             </label>
 
+            <label class="flex items-center justify-between gap-2 text-xs cursor-pointer">
+              <span class="flex items-center gap-2 min-w-0">
+                <input type="checkbox" id="chkIncMonthlyPassFree" checked onchange="window.trickcalUpdateElifCalc && window.trickcalUpdateElifCalc()" class="ui-checkbox" />
+                <span class="font-semibold text-main">월간 패스 무료 보상 (엘리프 280~500 중 최소 280 · 사도모집·카드 티켓 3장씩)</span>
+              </span>
+              <strong class="font-pop text-green-dark shrink-0">+280 / 월</strong>
+            </label>
+
+            <label class="flex items-center justify-between gap-2 text-xs cursor-pointer">
+              <span class="flex items-center gap-2 min-w-0">
+                <input type="checkbox" id="chkIncInterview" checked onchange="window.trickcalUpdateElifCalc && window.trickcalUpdateElifCalc()" class="ui-checkbox" />
+                <span class="font-semibold text-main truncate">면접 보상 (10 × 월 2회)</span>
+              </span>
+              <strong class="font-pop text-green-dark shrink-0">+20 / 월</strong>
+            </label>
+
             <div class="flex flex-col gap-1 pt-1 border-t">
               <div class="flex items-center justify-between gap-2 text-xs">
                 <span class="font-semibold text-main">던전·침략 클리어 반복 업적 보상 (기록소)</span>
@@ -1444,6 +1460,49 @@
                 <option value="45" data-icon="🔥" data-color="#e5a93c">왕사탕 8충+ 고강도 파밍 (반복 업적 가속 · 약 +45/일)</option>
                 <option value="0" data-icon="•" data-color="#7c5836">업적 보상 제외 (고정 확정 수급만 계산 · +0/일)</option>
               </select>
+            </div>
+
+            <div class="flex flex-col gap-1.5 pt-1 border-t">
+              <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+                <span class="font-semibold text-main">반복 콘텐츠 보상 <span class="text-muted">(커뮤니티 추정치 · 월 환산)</span></span>
+                <strong id="elifRecurringVal" class="font-pop text-green-dark shrink-0">+0 / 월</strong>
+              </div>
+              <select id="selIncRecurringMode" onchange="window.trickcalUpdateElifCalc && window.trickcalUpdateElifCalc()" class="ui-select w-full" aria-label="반복 콘텐츠 보상 추정 기준">
+                <option value="min" data-icon="🌱" data-color="#56c25b" selected>최소치 기준 (하위 랭킹·일부 클리어)</option>
+                <option value="avg" data-icon="⚡" data-color="#2eb8ac">중간값 기준 (최소~최대의 가운데)</option>
+              </select>
+              <label class="flex items-center justify-between gap-2 text-xs cursor-pointer">
+                <span class="flex items-center gap-2 min-w-0">
+                  <input type="checkbox" id="chkIncRecTheater" onchange="window.trickcalUpdateElifCalc && window.trickcalUpdateElifCalc()" class="ui-checkbox" />
+                  <span class="font-semibold text-main">테마극장 (스테이지·업적·드림랜드·스토리 · 2주 주기)</span>
+                </span>
+                <strong data-rec-label="theater" class="font-pop text-green-dark shrink-0">+710 / 월</strong>
+              </label>
+              <label class="flex items-center justify-between gap-2 text-xs cursor-pointer">
+                <span class="flex items-center gap-2 min-w-0">
+                  <input type="checkbox" id="chkIncRecClash" onchange="window.trickcalUpdateElifCalc && window.trickcalUpdateElifCalc()" class="ui-checkbox" />
+                  <span class="font-semibold text-main">차원대충돌 1.0·2.0 (2주마다 번갈아 · 스테이지+랭킹)</span>
+                </span>
+                <strong data-rec-label="clash" class="font-pop text-green-dark shrink-0">+2,540 / 월</strong>
+              </label>
+              <label class="flex items-center justify-between gap-2 text-xs cursor-pointer">
+                <span class="flex items-center gap-2 min-w-0">
+                  <input type="checkbox" id="chkIncRecFrontier" onchange="window.trickcalUpdateElifCalc && window.trickcalUpdateElifCalc()" class="ui-checkbox" />
+                  <span class="font-semibold text-main">엘리아스 프론티어 (2달에 1회 · 코인 미션+랭킹)</span>
+                </span>
+                <strong data-rec-label="frontier" class="font-pop text-green-dark shrink-0">+500 / 월</strong>
+              </label>
+              <label class="flex items-center justify-between gap-2 text-xs cursor-pointer">
+                <span class="flex items-center gap-2 min-w-0">
+                  <input type="checkbox" id="chkIncRecPvp" onchange="window.trickcalUpdateElifCalc && window.trickcalUpdateElifCalc()" class="ui-checkbox" />
+                  <span class="font-semibold text-main">줘팸터 시즌 랭킹 (시즌당 500~1,500 · 월 1시즌 가정, 등반 보상 제외)</span>
+                </span>
+                <strong data-rec-label="pvp" class="font-pop text-green-dark shrink-0">+500 / 월</strong>
+              </label>
+              <p id="elifRecurringTickets" class="text-[11px] text-muted leading-relaxed"></p>
+              <p class="text-[11px] text-muted leading-relaxed">
+                출처: <a href="https://gall.dcinside.com/mgallery/board/view/?id=rollthechess&no=3974347" target="_blank" rel="noopener noreferrer" class="text-accent underline">트릭컬 갤러리 월간 뽑기재화 계산 ↗</a> (작성자 추정 포함). 메인 스토리·사복 패스·패키지 구경 엘리프처럼 편차가 큰 항목은 빠져 있습니다.
+              </p>
             </div>
 
             <label class="flex items-center justify-between gap-2 text-xs cursor-pointer pt-1 border-t">
@@ -3238,6 +3297,18 @@
       if (amortizeChk) amortizeChk.checked = Boolean(state.eventAmortize);
     }
 
+    // 반복 콘텐츠 월 환산 엘리프 (트릭컬 갤러리 3974347 글의 추정치)
+    // - 테마극장: 작성자 월 합계 추정 710, 사도모집 26·카드 20 (200회 업적 3 + 테극 상점 10, 2주 주기)
+    // - 차원대충돌: 2주마다 1.0/2.0 번갈아 → 월 1회씩. 1.0 1,020~2,400 / 2.0 1,520~2,620
+    // - 프론티어: 2달에 1회 1,000~1,620 → 월 절반, 상점 유엘 300·티켓 5장씩도 절반
+    // - 줘팸터: 시즌 랭킹 500~1,500, 시즌 주기 미확인이라 월 1시즌으로 가정
+    const RECURRING_CONTENT_ELIF = {
+      theater: { checkboxId: 'chkIncRecTheater', min: 710, avg: 710, apostleTickets: 26, cardTickets: 20 },
+      clash: { checkboxId: 'chkIncRecClash', min: 1020 + 1520, avg: 1710 + 2070 },
+      frontier: { checkboxId: 'chkIncRecFrontier', min: 500, avg: 655, apostleTickets: 2.5, cardTickets: 2.5, paidElif: 150 },
+      pvp: { checkboxId: 'chkIncRecPvp', min: 500, avg: 1000 }
+    };
+
     function updateElifAndDosirakCalculators() {
       // 0) 일회성 이벤트 엘리프 집계 (선택 시 30일 내 마감분을 일평균으로 수급에 합산)
       const eventSummary = computeEventElifSummary();
@@ -3252,7 +3323,37 @@
       const incDungeon = Number(document.getElementById('selIncDungeonAchv')?.value || 30);
       const incMonthlySub = document.getElementById('chkIncMonthlySub')?.checked ? 130 : 0;
 
-      const totalIncome = incDailyQ + incCashDaily + incWeeklyAvg + incCashWmAvg + incDungeon + incMonthlySub + incEventAvg;
+      // 월 단위 수급(패스·면접·반복 콘텐츠)은 합산 후 ÷30으로 일환산
+      const passOn = Boolean(document.getElementById('chkIncMonthlyPassFree')?.checked);
+      const incMonthlyFixed = (passOn ? 280 : 0) + (document.getElementById('chkIncInterview')?.checked ? 20 : 0);
+      const recMode = document.getElementById('selIncRecurringMode')?.value === 'avg' ? 'avg' : 'min';
+      let recMonthly = 0;
+      let ticketsApostle = passOn ? 3 : 0;
+      let ticketsCard = passOn ? 3 : 0;
+      let paidElif = 0;
+      Object.entries(RECURRING_CONTENT_ELIF).forEach(([key, item]) => {
+        const value = item[recMode];
+        const labelEl = document.querySelector(`[data-rec-label="${key}"]`);
+        if (labelEl) labelEl.textContent = `+${value.toLocaleString()} / 월`;
+        if (!document.getElementById(item.checkboxId)?.checked) return;
+        recMonthly += value;
+        ticketsApostle += item.apostleTickets || 0;
+        ticketsCard += item.cardTickets || 0;
+        paidElif += item.paidElif || 0;
+      });
+      const recValEl = document.getElementById('elifRecurringVal');
+      if (recValEl) recValEl.textContent = `+${recMonthly.toLocaleString()} / 월`;
+      const ticketEl = document.getElementById('elifRecurringTickets');
+      if (ticketEl) {
+        const fmtTicket = (n) => (n % 1 ? n.toFixed(1) : String(n));
+        ticketEl.textContent =
+          `체크한 항목의 월간 뽑기권: 사도모집 티켓 ${fmtTicket(ticketsApostle)}장 · 카드 티켓 ${fmtTicket(ticketsCard)}장` +
+          (paidElif > 0 ? ` · 유료 엘리프 +${paidElif}` : '') +
+          ' (엘리프 합계와 별도)';
+      }
+      const incMonthlyAvg = Math.round((incMonthlyFixed + recMonthly) / 30);
+
+      const totalIncome = incDailyQ + incCashDaily + incWeeklyAvg + incCashWmAvg + incDungeon + incMonthlySub + incEventAvg + incMonthlyAvg;
 
       // 2) 일일 무료 엘리프 지출 계산
       const hasDiscount = Boolean(document.getElementById('chkExpTributeDiscount')?.checked);
@@ -3295,6 +3396,7 @@
       if (incSubEl) {
         incSubEl.textContent =
           `30일 환산: +${(totalIncome * 30).toLocaleString()} 엘리프` +
+          (incMonthlyAvg > 0 ? ` (월 단위 보상 일평균 +${incMonthlyAvg} 포함)` : '') +
           (incEventAvg > 0 ? ` (이벤트 일평균 +${incEventAvg} 포함)` : '');
       }
 
@@ -5441,7 +5543,7 @@
       }
 
       if (droneMaxHoursSelect) enhanceSelectWithTrickcalDropdown(droneMaxHoursSelect, 'w-full');
-      ['selIncDungeonAchv', 'selExpKingCandy', 'selExpStarCandy', 'selDosirakDays', 'selDosirakWebshopCandy'].forEach((selId) => {
+      ['selIncDungeonAchv', 'selIncRecurringMode', 'selExpKingCandy', 'selExpStarCandy', 'selDosirakDays', 'selDosirakWebshopCandy'].forEach((selId) => {
         const sEl = document.getElementById(selId);
         if (sEl) enhanceSelectWithTrickcalDropdown(sEl, 'w-full');
       });
