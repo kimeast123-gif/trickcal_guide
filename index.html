@@ -1116,6 +1116,81 @@
     :root[data-theme="dark"] .bg-drone-frame { background-color: #23384A; }
     :root[data-theme="dark"] img { filter: brightness(0.95); }
 
+
+    /* =====================================================================
+       v1.9 가독성 — 글자 크기 한 단계 키움 · 섹션 제목 통일(왼쪽 색 줄) · 카드 색 줄이기
+       ===================================================================== */
+    body { font-size: 15px; }
+    .text-\[10px\] { font-size: 11.5px; }
+    .text-\[11px\] { font-size: 12.5px; }
+    .text-xs { font-size: 13.5px; }
+    .text-sm { font-size: 15px; }
+    .text-base { font-size: 16.5px; }
+    .text-lg { font-size: 19px; }
+    .text-xl { font-size: 21px; }
+    @media (min-width: 640px) {
+      .sm\:text-sm { font-size: 15px; }
+      .sm\:text-base { font-size: 17px; }
+      .sm\:text-lg { font-size: 19px; }
+      .sm\:text-xl { font-size: 22px; }
+    }
+    body.mobile-ui-mode .text-\[10px\] { font-size: 11.5px; }
+    .leading-relaxed { line-height: 1.65; }
+    .ui-tag { font-size: 12px; padding: 3px 10px; }
+    .ui-select { font-size: 13px; }
+    .trickcal-dropdown-trigger { font-size: 13.5px; padding: 7px 12px; }
+    .trickcal-dropdown-item { font-size: 13.5px; }
+    .site-link-btn { font-size: 13px; }
+    @media (min-width: 640px) { .site-link-btn { font-size: 13.5px; } }
+
+    /* 글자형 버튼(사용법 안내 등)은 브라우저 기본 버튼 상자 없이 링크처럼 */
+    button.underline { background: transparent; border: 0; padding: 0; color: var(--text-muted); }
+    button.underline:hover { color: var(--text-main); }
+
+    /* 섹션 제목: 왼쪽 초록 세로줄 */
+    .section-title {
+      position: relative;
+      padding-left: 13px;
+    }
+    .section-title::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 4px;
+      height: 1.05em;
+      border-radius: 4px;
+      background-color: var(--accent-green);
+    }
+    /* 카드 안 칸의 머리글: 같은 줄, 조금 가늘게 */
+    .ui-subbox > .border-b:first-child > strong.font-pop:first-child,
+    .ui-subbox > .border-b:first-child > span.font-pop:first-child {
+      position: relative;
+      padding-left: 11px;
+    }
+    .ui-subbox > .border-b:first-child > strong.font-pop:first-child::before,
+    .ui-subbox > .border-b:first-child > span.font-pop:first-child::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 3px;
+      height: 1em;
+      border-radius: 3px;
+      background-color: var(--accent-green);
+      opacity: 0.75;
+    }
+
+    /* 색 줄이기: 경고·강조 카드는 흰 면 그대로, 왼쪽 색 줄로만 표시 */
+    .ui-card-warn { background-color: var(--bg-card); border-color: var(--line-card); box-shadow: var(--shadow-card), inset 4px 0 0 var(--warn-bar); }
+    .ui-card-max { background-color: var(--bg-card); border-color: var(--line-card); box-shadow: var(--shadow-card), inset 4px 0 0 var(--max-bar); }
+    .bg-green-soft { background-color: var(--bg-sub); border-color: var(--line-soft) !important; box-shadow: inset 4px 0 0 var(--c-green-accent); }
+    .bg-amber-soft { background-color: var(--bg-sub); border-color: var(--line-soft) !important; box-shadow: inset 4px 0 0 var(--warn-bar); }
+    .border-\[\#c85219\] { border-color: var(--line-card); box-shadow: inset 3px 0 0 var(--max-bar); }
+    .border-\[\#337b46\] { border-color: var(--line-soft); }
+
     /* 모바일 세로: 헤더 제목이 잘리지 않게 두 줄 허용 */
     body.mobile-ui-mode h1.truncate {
       white-space: normal;
@@ -1422,7 +1497,7 @@
       <div class="flex flex-col gap-2">
         <div class="flex items-center justify-between gap-2 px-1">
           <div class="flex items-center gap-1.5">
-            <span class="font-pop text-sm sm:text-base text-main">교단 성물 & 빵주 드론 타이머</span>
+            <span class="section-title font-pop text-sm sm:text-base text-main">교단 성물 & 빵주 드론 타이머</span>
             <span class="ui-tag text-[10px]">탭 제목 실시간 연동</span>
           </div>
           <button
@@ -1641,7 +1716,7 @@
     <section class="ui-card p-4 sm:p-5 flex flex-col gap-3.5" data-mobile-panel="briefing checklist">
       <div class="flex flex-wrap items-center justify-between gap-2 pb-2.5 border-b">
         <div class="flex items-center gap-2 min-w-0">
-          <h2 class="font-pop text-base sm:text-lg text-main truncate">💎 무료 엘리프 일일 손익 & 🍱 3.25주년 왕사탕 도시락 가이드</h2>
+          <h2 class="section-title font-pop text-base sm:text-lg text-main truncate">💎 무료 엘리프 일일 손익 & 🍱 3.25주년 왕사탕 도시락 가이드</h2>
           <span id="calcQuickBadge" class="ui-tag ui-tag-active shrink-0">실시간 계산</span>
         </div>
         <div class="flex items-center gap-1.5">
@@ -2160,7 +2235,7 @@
           <div class="flex flex-wrap items-center justify-between gap-2 pb-2.5 border-b">
             <div>
               <div class="flex items-center gap-2">
-                <h2 class="font-pop text-base sm:text-lg text-main">테마극장 일일 루틴 · 성물/사복 패스 · 마감 체크리스트</h2>
+                <h2 class="section-title font-pop text-base sm:text-lg text-main">테마극장 일일 루틴 · 성물/사복 패스 · 마감 체크리스트</h2>
                 <span id="checklistProgressBadge" class="ui-tag ui-tag-active">0 / 7 완료</span>
               </div>
 
@@ -2248,7 +2323,7 @@
           <div class="flex flex-wrap items-center justify-between gap-2 pb-2.5 border-b">
             <div>
               <div class="flex items-center gap-2">
-                <h2 class="font-pop text-base sm:text-lg text-main">핵심 픽업 · 테마극장 · 시즌 마감 타임라인</h2>
+                <h2 class="section-title font-pop text-base sm:text-lg text-main">핵심 픽업 · 테마극장 · 시즌 마감 타임라인</h2>
                 <span id="activeEventCountBadge" class="ui-tag">5건</span>
               </div>
 
@@ -2413,7 +2488,7 @@
         <div class="flex flex-col gap-3">
           <div class="flex flex-wrap items-center justify-between gap-2 pb-2 border-b">
             <div class="flex flex-col gap-0.5 min-w-0">
-              <h2 class="font-pop text-base sm:text-lg text-main">공식 라운지 공지</h2>
+              <h2 class="section-title font-pop text-base sm:text-lg text-main">공식 라운지 공지</h2>
               <span id="loungeLastUpdatedText" class="text-[11px] text-muted">라운지 공지 불러오는 중…</span>
             </div>
             <div class="flex flex-wrap items-center gap-1">
@@ -2437,7 +2512,7 @@
       <span>
         본 위젯은 비영리 팬 제작 보조 도구이며, 사용된 인게임 이미지 및 지식재산권(IP)은 <strong>㈜에피드게임즈(EPID Games)</strong>에 귀속됩니다.
       </span>
-      <span id="footerVersionBadge" class="ui-tag text-[10px]">v1.8</span>
+      <span id="footerVersionBadge" class="ui-tag text-[10px]">v1.9</span>
     </footer>
 
     <!-- [모바일 전용 하단 앱 탭 바] 기본 '전체 한눈에(all)'로 모든 데이터 누락 없이 표시 & 원하는 탭 단독 필터 지원 -->
