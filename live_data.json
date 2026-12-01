@@ -1,8 +1,47 @@
 {
-  "generatedAt": "2026-11-27T10:06:11.963Z",
+  "generatedAt": "2026-12-01T20:49:42.043Z",
   "version": 1,
   "source": "naver-game-lounge",
   "notices": [
+    {
+      "id": "8531117",
+      "category": "이벤트",
+      "title": "[테마극장] 신규 테마극장 🎬 <비상! 재난 속 대피로는 어디?!>",
+      "date": "2026-12-01",
+      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8531117",
+      "board": "테마극장 PV"
+    },
+    {
+      "id": "8531088",
+      "category": "이벤트",
+      "title": "[이벤트] 신규 스펙타클 카드 뽑기 예정 안내(~12월 17일)",
+      "date": "2026-12-01",
+      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8531088",
+      "board": "진행 이벤트",
+      "startAt": "2026-12-03T11:00:00+09:00",
+      "endAt": "2026-12-17T10:59:00+09:00"
+    },
+    {
+      "id": "8531078",
+      "category": "이벤트",
+      "title": "[이벤트] 신규 픽업 사도 모집 진행 예정 안내(~12월 17일)",
+      "date": "2026-12-01",
+      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8531078",
+      "board": "진행 이벤트",
+      "startAt": "2026-12-03T11:00:00+09:00",
+      "endAt": "2026-12-17T10:59:00+09:00",
+      "apostle": "머피"
+    },
+    {
+      "id": "8531077",
+      "category": "이벤트",
+      "title": "[테마극장] <비상! 재난 속 대피로는 어디?!> 오픈 예정 안내(~12월 17일)",
+      "date": "2026-12-01",
+      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8531077",
+      "board": "진행 이벤트",
+      "startAt": "2026-12-03T11:00:00+09:00",
+      "endAt": "2026-12-17T10:59:00+09:00"
+    },
     {
       "id": "8516317",
       "category": "공지",
@@ -144,42 +183,6 @@
       "date": "2026-11-19",
       "url": "https://game.naver.com/lounge/Trickcal/board/detail/8483336",
       "board": "공식 영상"
-    },
-    {
-      "id": "8479236",
-      "category": "점검·업데이트",
-      "title": "[업데이트] 주말 콘텐츠 「트릭다이스」 BETA 오픈 안내",
-      "date": "2026-11-18",
-      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8479236",
-      "board": "업데이트",
-      "startAt": "2026-11-20T12:00:00+09:00",
-      "endAt": "2026-11-23T03:59:00+09:00"
-    },
-    {
-      "id": "8479219",
-      "category": "점검·업데이트",
-      "title": "[업데이트] 11월 19일(목) 업데이트 예정 내역 안내",
-      "date": "2026-11-18",
-      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8479219",
-      "board": "업데이트",
-      "startAt": "2026-11-19T11:00:00+09:00",
-      "endAt": "2026-12-03T10:59:00+09:00"
-    },
-    {
-      "id": "8479213",
-      "category": "점검·업데이트",
-      "title": "[점검] 11월 19일(목) 정기점검 예정 안내(AOS 완료)",
-      "date": "2026-11-18",
-      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8479213",
-      "board": "공지사항"
-    },
-    {
-      "id": "8475247",
-      "category": "이벤트",
-      "title": "[테마극장] 신규 테마극장 🎬 <엘프를 위하여! 마법의 신비를 그대에게!>",
-      "date": "2026-11-17",
-      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8475247",
-      "board": "테마극장 PV"
     }
   ],
   "coupons": [
