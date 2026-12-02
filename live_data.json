@@ -1,8 +1,36 @@
 {
-  "generatedAt": "2026-12-01T20:49:42.043Z",
+  "generatedAt": "2026-12-02T16:42:56.198Z",
   "version": 1,
   "source": "naver-game-lounge",
   "notices": [
+    {
+      "id": "8535207",
+      "category": "점검·업데이트",
+      "title": "[업데이트] 주말 콘텐츠 「무럭 무럭! 파워 타워!」 정규 시즌 오픈 안내",
+      "date": "2026-12-02",
+      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8535207",
+      "board": "업데이트",
+      "startAt": "2026-12-04T12:00:00+09:00",
+      "endAt": "2026-12-07T03:59:00+09:00"
+    },
+    {
+      "id": "8535197",
+      "category": "점검·업데이트",
+      "title": "[업데이트] 12월 3일(목) 업데이트 예정 내역 안내",
+      "date": "2026-12-02",
+      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8535197",
+      "board": "업데이트",
+      "startAt": "2026-12-03T11:00:00+09:00",
+      "endAt": "2026-12-17T10:59:00+09:00"
+    },
+    {
+      "id": "8535194",
+      "category": "점검·업데이트",
+      "title": "[점검] 12월 3일(목) 정기점검 예정 안내",
+      "date": "2026-12-02",
+      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8535194",
+      "board": "공지사항"
+    },
     {
       "id": "8531117",
       "category": "이벤트",
@@ -159,30 +187,6 @@
       "date": "2026-11-20",
       "url": "https://game.naver.com/lounge/Trickcal/board/detail/8487170",
       "board": "공지사항"
-    },
-    {
-      "id": "8485232",
-      "category": "공지",
-      "title": "[안내] 11월 19일(목) 확인된 문제 현상 안내",
-      "date": "2026-11-19",
-      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8485232",
-      "board": "공지사항"
-    },
-    {
-      "id": "8484122",
-      "category": "점검·업데이트",
-      "title": "[안내] 앱스토어(iOS) 업데이트 지연 안내",
-      "date": "2026-11-19",
-      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8484122",
-      "board": "공지사항"
-    },
-    {
-      "id": "8483336",
-      "category": "점검·업데이트",
-      "title": "[업데이트PV] 11월 19일(목) 신규 업데이트 내역 안내(수정)",
-      "date": "2026-11-19",
-      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8483336",
-      "board": "공식 영상"
     }
   ],
   "coupons": [
