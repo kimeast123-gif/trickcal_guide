@@ -1,8 +1,18 @@
 {
-  "generatedAt": "2026-12-03T18:44:13.459Z",
+  "generatedAt": "2026-12-08T19:43:19.597Z",
   "version": 1,
   "source": "naver-game-lounge",
   "notices": [
+    {
+      "id": "8560498",
+      "category": "이벤트",
+      "title": "[이벤트] 신규 픽업 사도 모집 진행 예정 안내(~12월 17일)",
+      "date": "2026-12-08",
+      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8560498",
+      "board": "진행 이벤트",
+      "startAt": "2026-12-10T11:00:00+09:00",
+      "endAt": "2026-12-17T10:59:00+09:00"
+    },
     {
       "id": "8538960",
       "category": "이벤트",
@@ -177,16 +187,6 @@
       "board": "진행 이벤트",
       "startAt": "2026-11-26T11:00:00+09:00",
       "endAt": "2026-12-03T10:59:00+09:00"
-    },
-    {
-      "id": "8500240",
-      "category": "공지",
-      "title": "[안내] 공식 작가 휴재 안내 및 공식 작가 리프레시 제도 신설의 건",
-      "date": "2026-11-23",
-      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8500240",
-      "board": "공지사항",
-      "startAt": "2026-11-23T00:00:00+09:00",
-      "endAt": "2026-12-14T23:59:00+09:00"
     }
   ],
   "coupons": [
