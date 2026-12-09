@@ -1,8 +1,36 @@
 {
-  "generatedAt": "2026-12-08T19:43:19.597Z",
+  "generatedAt": "2026-12-09T18:48:06.864Z",
   "version": 1,
   "source": "naver-game-lounge",
   "notices": [
+    {
+      "id": "8564450",
+      "category": "점검·업데이트",
+      "title": "[업데이트] 신규 상품 [리코타] 꼬까옷 패스 판매 상세 안내",
+      "date": "2026-12-09",
+      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8564450",
+      "board": "업데이트",
+      "startAt": "2026-12-10T11:00:00+09:00",
+      "endAt": "2026-12-24T10:59:00+09:00"
+    },
+    {
+      "id": "8564434",
+      "category": "점검·업데이트",
+      "title": "[업데이트] 12월 10일(목) 업데이트 예정 내역 안내",
+      "date": "2026-12-09",
+      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8564434",
+      "board": "업데이트",
+      "startAt": "2026-12-10T11:00:00+09:00",
+      "endAt": "2026-12-17T10:59:00+09:00"
+    },
+    {
+      "id": "8564431",
+      "category": "점검·업데이트",
+      "title": "[점검] 12월 10일(목) 정기점검 예정 안내",
+      "date": "2026-12-09",
+      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8564431",
+      "board": "공지사항"
+    },
     {
       "id": "8560498",
       "category": "이벤트",
@@ -159,34 +187,6 @@
       "date": "2026-11-25",
       "url": "https://game.naver.com/lounge/Trickcal/board/detail/8507313",
       "board": "공지사항"
-    },
-    {
-      "id": "8507297",
-      "category": "점검·업데이트",
-      "title": "[점검] 11월 26일(목) 정기점검 예정 안내(완료)",
-      "date": "2026-11-25",
-      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8507297",
-      "board": "공지사항"
-    },
-    {
-      "id": "8503281",
-      "category": "이벤트",
-      "title": "[이벤트] 12월 출석 이벤트 진행 예정 안내(~1월 1일)",
-      "date": "2026-11-24",
-      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8503281",
-      "board": "진행 이벤트",
-      "startAt": "2026-12-01T04:00:00+09:00",
-      "endAt": "2027-01-01T03:59:00+09:00"
-    },
-    {
-      "id": "8503277",
-      "category": "이벤트",
-      "title": "[이벤트] 신규 픽업 엘다인 사도 모집 진행 예정 안내(~12월 3일)",
-      "date": "2026-11-24",
-      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8503277",
-      "board": "진행 이벤트",
-      "startAt": "2026-11-26T11:00:00+09:00",
-      "endAt": "2026-12-03T10:59:00+09:00"
     }
   ],
   "coupons": [
