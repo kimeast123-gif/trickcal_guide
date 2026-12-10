@@ -1,8 +1,16 @@
 {
-  "generatedAt": "2026-12-09T18:48:06.864Z",
+  "generatedAt": "2026-12-10T08:11:29.427Z",
   "version": 1,
   "source": "naver-game-lounge",
   "notices": [
+    {
+      "id": "8567545",
+      "category": "점검·업데이트",
+      "title": "[업데이트PV] 12월 10일(목) 신규 업데이트 내역 안내",
+      "date": "2026-12-10",
+      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8567545",
+      "board": "공식 영상"
+    },
     {
       "id": "8564450",
       "category": "점검·업데이트",
@@ -26,7 +34,7 @@
     {
       "id": "8564431",
       "category": "점검·업데이트",
-      "title": "[점검] 12월 10일(목) 정기점검 예정 안내",
+      "title": "[점검] 12월 10일(목) 정기점검 예정 안내(완료)",
       "date": "2026-12-09",
       "url": "https://game.naver.com/lounge/Trickcal/board/detail/8564431",
       "board": "공지사항"
@@ -179,26 +187,9 @@
       "board": "업데이트",
       "startAt": "2026-11-26T11:00:00+09:00",
       "endAt": "2026-12-03T10:59:00+09:00"
-    },
-    {
-      "id": "8507313",
-      "category": "공지",
-      "title": "[안내] 트릭컬 리바이브 PC 클라이언트 출시 안내",
-      "date": "2026-11-25",
-      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8507313",
-      "board": "공지사항"
     }
   ],
-  "coupons": [
-    {
-      "code": "트릭컬PC버전출시",
-      "reward": "사도 모집 티켓 10개 + 1,000,000 골드",
-      "desc": "[쿠폰] PC 클라이언트 출시 기념 쿠폰 안내(~12월 10일)",
-      "expiresAt": "2026-12-10T10:59:00+09:00",
-      "periodLabel": "~12/10 10:59",
-      "sourceUrl": "https://game.naver.com/lounge/Trickcal/board/detail/8512297"
-    }
-  ],
+  "coupons": [],
   "events": [],
   "schedules": []
 }
