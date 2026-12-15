@@ -1,8 +1,64 @@
 {
-  "generatedAt": "2026-12-12T09:22:17.371Z",
+  "generatedAt": "2026-12-15T16:58:25.833Z",
   "version": 1,
   "source": "naver-game-lounge",
   "notices": [
+    {
+      "id": "8586697",
+      "category": "이벤트",
+      "title": "[테마극장] 신규 테마극장 🎬 <마음 다른 흑백의 간극>",
+      "date": "2026-12-15",
+      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8586697",
+      "board": "테마극장 PV"
+    },
+    {
+      "id": "8586674",
+      "category": "이벤트",
+      "title": "[이벤트] 트릭컬과 함께 연말 보내기!(~1월 1일)",
+      "date": "2026-12-15",
+      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8586674",
+      "board": "진행 이벤트"
+    },
+    {
+      "id": "8586670",
+      "category": "이벤트",
+      "title": "[이벤트] 특별 7일 미션 이벤트 진행 예정 안내(~12월 31일)",
+      "date": "2026-12-15",
+      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8586670",
+      "board": "진행 이벤트",
+      "startAt": "2026-12-17T11:00:00+09:00",
+      "endAt": "2026-12-31T10:59:00+09:00"
+    },
+    {
+      "id": "8586668",
+      "category": "이벤트",
+      "title": "[이벤트] 신규 스펙타클 카드 뽑기 예정 안내(~12월 31일)",
+      "date": "2026-12-15",
+      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8586668",
+      "board": "진행 이벤트",
+      "startAt": "2026-12-17T11:00:00+09:00",
+      "endAt": "2026-12-31T10:59:00+09:00"
+    },
+    {
+      "id": "8586653",
+      "category": "이벤트",
+      "title": "[이벤트] 신규 픽업 사도 모집 진행 예정 안내(~12월 31일)(수정)",
+      "date": "2026-12-15",
+      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8586653",
+      "board": "진행 이벤트",
+      "startAt": "2026-12-17T11:00:00+09:00",
+      "endAt": "2026-12-31T10:59:00+09:00"
+    },
+    {
+      "id": "8586648",
+      "category": "이벤트",
+      "title": "[테마극장] <마음 다른 흑백의 간극> 오픈 예정 안내(~12월 31일)",
+      "date": "2026-12-15",
+      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8586648",
+      "board": "진행 이벤트",
+      "startAt": "2026-12-17T11:00:00+09:00",
+      "endAt": "2026-12-31T10:59:00+09:00"
+    },
     {
       "id": "8568956",
       "category": "공지",
@@ -131,62 +187,6 @@
       "startAt": "2026-12-03T11:00:00+09:00",
       "endAt": "2026-12-17T10:59:00+09:00",
       "apostle": "머피"
-    },
-    {
-      "id": "8531077",
-      "category": "이벤트",
-      "title": "[테마극장] <비상! 재난 속 대피로는 어디?!> 오픈 예정 안내(~12월 17일)",
-      "date": "2026-12-01",
-      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8531077",
-      "board": "진행 이벤트",
-      "startAt": "2026-12-03T11:00:00+09:00",
-      "endAt": "2026-12-17T10:59:00+09:00"
-    },
-    {
-      "id": "8516317",
-      "category": "공지",
-      "title": "[안내] 에피드게임즈 AGF 2026 참여 안내(수정)",
-      "date": "2026-11-27",
-      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8516317",
-      "board": "공지사항",
-      "startAt": "2026-12-04T00:00:00+09:00",
-      "endAt": "2026-12-06T23:59:00+09:00"
-    },
-    {
-      "id": "8515910",
-      "category": "공지",
-      "title": "[안내] 족제비와토끼작가 공식 웹툰 휴재 안내",
-      "date": "2026-11-27",
-      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8515910",
-      "board": "공지사항"
-    },
-    {
-      "id": "8512297",
-      "category": "쿠폰",
-      "title": "[쿠폰] PC 클라이언트 출시 기념 쿠폰 안내(~12월 10일)",
-      "date": "2026-11-26",
-      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8512297",
-      "board": "쿠폰"
-    },
-    {
-      "id": "8507323",
-      "category": "점검·업데이트",
-      "title": "[업데이트] 신규 상품 [리뉴아] 꼬까꼬까옷 패스 판매 상세 안내(수정)",
-      "date": "2026-11-25",
-      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8507323",
-      "board": "업데이트",
-      "startAt": "2026-11-26T11:00:00+09:00",
-      "endAt": "2026-12-10T10:59:00+09:00"
-    },
-    {
-      "id": "8507320",
-      "category": "점검·업데이트",
-      "title": "[업데이트] 11월 26일(목) 업데이트 예정 내역 안내",
-      "date": "2026-11-25",
-      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8507320",
-      "board": "업데이트",
-      "startAt": "2026-11-26T11:00:00+09:00",
-      "endAt": "2026-12-03T10:59:00+09:00"
     }
   ],
   "coupons": [],
