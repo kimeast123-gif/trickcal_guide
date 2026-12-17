@@ -1,8 +1,16 @@
 {
-  "generatedAt": "2026-12-16T18:50:23.541Z",
+  "generatedAt": "2026-12-17T07:04:10.151Z",
   "version": 1,
   "source": "naver-game-lounge",
   "notices": [
+    {
+      "id": "8594111",
+      "category": "점검·업데이트",
+      "title": "[업데이트PV] 12월 17일(목) 신규 업데이트 내역 안내",
+      "date": "2026-12-17",
+      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8594111",
+      "board": "공식 영상"
+    },
     {
       "id": "8591007",
       "category": "점검·업데이트",
@@ -26,7 +34,7 @@
     {
       "id": "8590992",
       "category": "점검·업데이트",
-      "title": "[점검] 12월 17일(목) 정기점검 예정 안내",
+      "title": "[점검] 12월 17일(목) 정기점검 예정 안내(완료)",
       "date": "2026-12-16",
       "url": "https://game.naver.com/lounge/Trickcal/board/detail/8590992",
       "board": "공지사항"
@@ -150,14 +158,6 @@
       "board": "진행 이벤트",
       "startAt": "2026-12-04T00:00:00+09:00",
       "endAt": "2026-12-06T23:59:00+09:00"
-    },
-    {
-      "id": "8538403",
-      "category": "점검·업데이트",
-      "title": "[업데이트PV] 12월 3일(목) 신규 업데이트 내역 안내",
-      "date": "2026-12-03",
-      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8538403",
-      "board": "공식 영상"
     },
     {
       "id": "8535207",
