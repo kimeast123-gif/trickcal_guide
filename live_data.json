@@ -1,8 +1,26 @@
 {
-  "generatedAt": "2026-12-21T16:02:26.813Z",
+  "generatedAt": "2026-12-22T11:19:37.461Z",
   "version": 1,
   "source": "naver-game-lounge",
   "notices": [
+    {
+      "id": "8613201",
+      "category": "점검·업데이트",
+      "title": "[업데이트PV] 신규 사복 업데이트 안내 PV - 고요한 밤, 비장한 소탕!",
+      "date": "2026-12-22",
+      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8613201",
+      "board": "공식 영상"
+    },
+    {
+      "id": "8613173",
+      "category": "이벤트",
+      "title": "[이벤트] [테마 사복] 5종 할인&특별 픽업 사도 모집 진행 안내(~12월 31일)",
+      "date": "2026-12-22",
+      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8613173",
+      "board": "진행 이벤트",
+      "startAt": "2026-12-24T11:00:00+09:00",
+      "endAt": "2026-12-31T10:59:00+09:00"
+    },
     {
       "id": "8609745",
       "category": "점검·업데이트",
@@ -120,14 +138,6 @@
       "board": "공지사항"
     },
     {
-      "id": "8567545",
-      "category": "점검·업데이트",
-      "title": "[업데이트PV] 12월 10일(목) 신규 업데이트 내역 안내",
-      "date": "2026-12-10",
-      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8567545",
-      "board": "공식 영상"
-    },
-    {
       "id": "8564450",
       "category": "점검·업데이트",
       "title": "[업데이트] 신규 상품 [리코타] 꼬까옷 패스 판매 상세 안내",
@@ -174,16 +184,6 @@
       "board": "진행 이벤트",
       "startAt": "2026-12-04T00:00:00+09:00",
       "endAt": "2026-12-06T23:59:00+09:00"
-    },
-    {
-      "id": "8535207",
-      "category": "점검·업데이트",
-      "title": "[업데이트] 주말 콘텐츠 「무럭 무럭! 파워 타워!」 정규 시즌 오픈 안내",
-      "date": "2026-12-02",
-      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8535207",
-      "board": "업데이트",
-      "startAt": "2026-12-04T12:00:00+09:00",
-      "endAt": "2026-12-07T03:59:00+09:00"
     }
   ],
   "coupons": [],
