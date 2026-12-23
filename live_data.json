@@ -1,8 +1,36 @@
 {
-  "generatedAt": "2026-12-22T11:19:37.461Z",
+  "generatedAt": "2026-12-23T10:48:12.411Z",
   "version": 1,
   "source": "naver-game-lounge",
   "notices": [
+    {
+      "id": "8616990",
+      "category": "점검·업데이트",
+      "title": "[업데이트] 예술의 쩐당 「에피카의 인형극장」 오픈 안내",
+      "date": "2026-12-23",
+      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8616990",
+      "board": "진행 이벤트",
+      "startAt": "2026-12-28T04:00:00+09:00",
+      "endAt": "2026-12-31T10:59:00+09:00"
+    },
+    {
+      "id": "8616987",
+      "category": "점검·업데이트",
+      "title": "[업데이트] 12월 24일(목) 업데이트 예정 내역 안내",
+      "date": "2026-12-23",
+      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8616987",
+      "board": "업데이트",
+      "startAt": "2026-12-24T11:00:00+09:00",
+      "endAt": "2026-12-31T10:59:00+09:00"
+    },
+    {
+      "id": "8616966",
+      "category": "점검·업데이트",
+      "title": "[점검] 12월 24일(목) 정기점검 예정 안내",
+      "date": "2026-12-23",
+      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8616966",
+      "board": "공지사항"
+    },
     {
       "id": "8613201",
       "category": "점검·업데이트",
@@ -156,34 +184,6 @@
       "board": "업데이트",
       "startAt": "2026-12-10T11:00:00+09:00",
       "endAt": "2026-12-17T10:59:00+09:00"
-    },
-    {
-      "id": "8564431",
-      "category": "점검·업데이트",
-      "title": "[점검] 12월 10일(목) 정기점검 예정 안내(완료)",
-      "date": "2026-12-09",
-      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8564431",
-      "board": "공지사항"
-    },
-    {
-      "id": "8560498",
-      "category": "이벤트",
-      "title": "[이벤트] 신규 픽업 사도 모집 진행 예정 안내(~12월 17일)",
-      "date": "2026-12-08",
-      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8560498",
-      "board": "진행 이벤트",
-      "startAt": "2026-12-10T11:00:00+09:00",
-      "endAt": "2026-12-17T10:59:00+09:00"
-    },
-    {
-      "id": "8538960",
-      "category": "이벤트",
-      "title": "[이벤트] AGF 2026 에피드게임즈의 공식 입장이 아닙니다 부스 상세 안내(~12월 6일)",
-      "date": "2026-12-03",
-      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8538960",
-      "board": "진행 이벤트",
-      "startAt": "2026-12-04T00:00:00+09:00",
-      "endAt": "2026-12-06T23:59:00+09:00"
     }
   ],
   "coupons": [],
