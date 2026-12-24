@@ -1,8 +1,16 @@
 {
-  "generatedAt": "2026-12-24T03:07:47.188Z",
+  "generatedAt": "2026-12-24T10:51:28.618Z",
   "version": 1,
   "source": "naver-game-lounge",
   "notices": [
+    {
+      "id": "8622045",
+      "category": "점검·업데이트",
+      "title": "[업데이트PV] 12월 24일(목) 신규 업데이트 내역 안내",
+      "date": "2026-12-24",
+      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8622045",
+      "board": "공식 영상"
+    },
     {
       "id": "8621036",
       "category": "공지",
@@ -34,7 +42,7 @@
     {
       "id": "8616966",
       "category": "점검·업데이트",
-      "title": "[점검] 12월 24일(목) 정기점검 예정 안내",
+      "title": "[점검] 12월 24일(목) 정기점검 예정 안내(완료)",
       "date": "2026-12-23",
       "url": "https://game.naver.com/lounge/Trickcal/board/detail/8616966",
       "board": "공지사항"
@@ -120,7 +128,7 @@
     {
       "id": "8586674",
       "category": "이벤트",
-      "title": "[이벤트] 트릭컬과 함께 연말 보내기!(~1월 1일)",
+      "title": "[이벤트] 트릭컬과 함께 연말 보내기!(~1월 1일)(수정)",
       "date": "2026-12-15",
       "url": "https://game.naver.com/lounge/Trickcal/board/detail/8586674",
       "board": "진행 이벤트"
@@ -172,16 +180,6 @@
       "date": "2026-12-10",
       "url": "https://game.naver.com/lounge/Trickcal/board/detail/8568956",
       "board": "공지사항"
-    },
-    {
-      "id": "8564450",
-      "category": "점검·업데이트",
-      "title": "[업데이트] 신규 상품 [리코타] 꼬까옷 패스 판매 상세 안내",
-      "date": "2026-12-09",
-      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8564450",
-      "board": "업데이트",
-      "startAt": "2026-12-10T11:00:00+09:00",
-      "endAt": "2026-12-24T10:59:00+09:00"
     }
   ],
   "coupons": [],
