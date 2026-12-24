@@ -1,8 +1,16 @@
 {
-  "generatedAt": "2026-12-23T10:48:12.411Z",
+  "generatedAt": "2026-12-24T03:07:47.188Z",
   "version": 1,
   "source": "naver-game-lounge",
   "notices": [
+    {
+      "id": "8621036",
+      "category": "공지",
+      "title": "[안내] 트릭컬 리바이브 카카오톡 이모티콘 볼따구콘3 출시 안내",
+      "date": "2026-12-24",
+      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8621036",
+      "board": "공지사항"
+    },
     {
       "id": "8616990",
       "category": "점검·업데이트",
@@ -174,16 +182,6 @@
       "board": "업데이트",
       "startAt": "2026-12-10T11:00:00+09:00",
       "endAt": "2026-12-24T10:59:00+09:00"
-    },
-    {
-      "id": "8564434",
-      "category": "점검·업데이트",
-      "title": "[업데이트] 12월 10일(목) 업데이트 예정 내역 안내",
-      "date": "2026-12-09",
-      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8564434",
-      "board": "업데이트",
-      "startAt": "2026-12-10T11:00:00+09:00",
-      "endAt": "2026-12-17T10:59:00+09:00"
     }
   ],
   "coupons": [],
