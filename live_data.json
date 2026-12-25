@@ -1,8 +1,18 @@
 {
-  "generatedAt": "2026-12-24T10:51:28.618Z",
+  "generatedAt": "2026-12-25T10:12:17.435Z",
   "version": 1,
   "source": "naver-game-lounge",
   "notices": [
+    {
+      "id": "8626031",
+      "category": "쿠폰",
+      "title": "[쿠폰] 크리스마스 기념 쿠폰 안내(~12월 31일)",
+      "date": "2026-12-25",
+      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8626031",
+      "board": "쿠폰",
+      "startAt": "2026-12-25T12:00:00+09:00",
+      "endAt": "2026-12-31T23:59:00+09:00"
+    },
     {
       "id": "8622045",
       "category": "점검·업데이트",
@@ -80,14 +90,6 @@
       "date": "2026-12-17",
       "url": "https://game.naver.com/lounge/Trickcal/board/detail/8595520",
       "board": "공지사항"
-    },
-    {
-      "id": "8594111",
-      "category": "점검·업데이트",
-      "title": "[업데이트PV] 12월 17일(목) 신규 업데이트 내역 안내",
-      "date": "2026-12-17",
-      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8594111",
-      "board": "공식 영상"
     },
     {
       "id": "8591007",
@@ -182,7 +184,16 @@
       "board": "공지사항"
     }
   ],
-  "coupons": [],
+  "coupons": [
+    {
+      "code": "SANTACUAYO",
+      "reward": "크리스마스의 온기 이름 꾸미기 + 딥다크 초콜릿 아이스크림 1개 + 해적 만화 고기 구이 1개 + 1급 비밀의 포도주스 1개 + 머스크 멜론 보코치니 1개 + 악령 푸딩 1개 + ",
+      "desc": "[쿠폰] 크리스마스 기념 쿠폰 안내(~12월 31일)",
+      "expiresAt": "2026-12-31T23:59:00+09:00",
+      "periodLabel": "~12/31 23:59",
+      "sourceUrl": "https://game.naver.com/lounge/Trickcal/board/detail/8626031"
+    }
+  ],
   "events": [],
   "schedules": []
 }
