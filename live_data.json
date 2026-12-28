@@ -1,8 +1,18 @@
 {
-  "generatedAt": "2026-12-25T10:12:17.435Z",
+  "generatedAt": "2026-12-28T08:48:22.304Z",
   "version": 1,
   "source": "naver-game-lounge",
   "notices": [
+    {
+      "id": "8635310",
+      "category": "쿠폰",
+      "title": "[쿠폰] 새해맞이 준비 쿠폰 안내(~1월 14일)",
+      "date": "2026-12-28",
+      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8635310",
+      "board": "쿠폰",
+      "startAt": "2026-12-28T17:00:00+09:00",
+      "endAt": "2027-01-14T10:59:00+09:00"
+    },
     {
       "id": "8626031",
       "category": "쿠폰",
@@ -52,7 +62,7 @@
     {
       "id": "8616966",
       "category": "점검·업데이트",
-      "title": "[점검] 12월 24일(목) 정기점검 예정 안내(완료)",
+      "title": "[점검] 12월 24일(목) 정기점검 예정 안내(완료)(추가)",
       "date": "2026-12-23",
       "url": "https://game.naver.com/lounge/Trickcal/board/detail/8616966",
       "board": "공지사항"
@@ -174,17 +184,17 @@
       "board": "진행 이벤트",
       "startAt": "2026-12-17T11:00:00+09:00",
       "endAt": "2026-12-31T10:59:00+09:00"
-    },
-    {
-      "id": "8568956",
-      "category": "공지",
-      "title": "[안내] 12월 10일(목) 확인된 문제 현상 안내(수정)",
-      "date": "2026-12-10",
-      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8568956",
-      "board": "공지사항"
     }
   ],
   "coupons": [
+    {
+      "code": "NEWYEARGIFT",
+      "reward": "엘리프 2,027개",
+      "desc": "[쿠폰] 새해맞이 준비 쿠폰 안내(~1월 14일)",
+      "expiresAt": "2027-01-14T10:59:00+09:00",
+      "periodLabel": "~01/14 10:59",
+      "sourceUrl": "https://game.naver.com/lounge/Trickcal/board/detail/8635310"
+    },
     {
       "code": "SANTACUAYO",
       "reward": "크리스마스의 온기 이름 꾸미기 + 딥다크 초콜릿 아이스크림 1개 + 해적 만화 고기 구이 1개 + 1급 비밀의 포도주스 1개 + 머스크 멜론 보코치니 1개 + 악령 푸딩 1개 + ",
