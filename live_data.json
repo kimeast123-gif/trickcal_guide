@@ -1,8 +1,116 @@
 {
-  "generatedAt": "2026-12-28T08:48:22.304Z",
+  "generatedAt": "2026-12-29T10:43:36.250Z",
   "version": 1,
   "source": "naver-game-lounge",
   "notices": [
+    {
+      "id": "8638623",
+      "category": "이벤트",
+      "title": "[이벤트] 1월 출석 이벤트 진행 예정 안내(~2월 1일)",
+      "date": "2026-12-29",
+      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8638623",
+      "board": "진행 이벤트",
+      "startAt": "2027-01-01T04:00:00+09:00",
+      "endAt": "2027-02-01T03:59:00+09:00"
+    },
+    {
+      "id": "8638621",
+      "category": "이벤트",
+      "title": "[이벤트] 신비한 눈사람 대축제 이벤트 진행 예정 안내(~1월 28일)",
+      "date": "2026-12-29",
+      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8638621",
+      "board": "진행 이벤트",
+      "startAt": "2026-12-31T11:00:00+09:00",
+      "endAt": "2027-01-28T10:59:00+09:00"
+    },
+    {
+      "id": "8638619",
+      "category": "이벤트",
+      "title": "[테마극장] 신규 테마극장 🎬 <별빛을 받드는 마음>",
+      "date": "2026-12-29",
+      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8638619",
+      "board": "테마극장 PV"
+    },
+    {
+      "id": "8638618",
+      "category": "이벤트",
+      "title": "[이벤트] 엘다인 사도 출시 기념 슈뢰딩거의 토끼 이벤트 진행 예정 안내(~1월 28일)",
+      "date": "2026-12-29",
+      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8638618",
+      "board": "진행 이벤트",
+      "startAt": "2026-12-31T11:00:00+09:00",
+      "endAt": "2027-01-28T10:59:00+09:00"
+    },
+    {
+      "id": "8638614",
+      "category": "이벤트",
+      "title": "[이벤트] 엘다인 사도 출시 기념 흩어진 소리를 따라 이벤트 진행 예정 안내(~1월 28일)",
+      "date": "2026-12-29",
+      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8638614",
+      "board": "진행 이벤트",
+      "startAt": "2026-12-31T11:00:00+09:00",
+      "endAt": "2027-01-28T10:59:00+09:00"
+    },
+    {
+      "id": "8638612",
+      "category": "이벤트",
+      "title": "[이벤트] 엘다인 사도 출시 기념 15일 특별 출석 이벤트 진행 예정 안내(~1월 28일)",
+      "date": "2026-12-29",
+      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8638612",
+      "board": "진행 이벤트",
+      "startAt": "2026-12-31T11:00:00+09:00",
+      "endAt": "2027-01-28T10:59:00+09:00"
+    },
+    {
+      "id": "8638609",
+      "category": "이벤트",
+      "title": "[이벤트] 엘다인 사도 출시 기념 웰컴 이벤트 진행 예정 안내(~1월 28일)",
+      "date": "2026-12-29",
+      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8638609",
+      "board": "진행 이벤트",
+      "startAt": "2026-12-31T11:00:00+09:00",
+      "endAt": "2027-01-28T10:59:00+09:00"
+    },
+    {
+      "id": "8638606",
+      "category": "이벤트",
+      "title": "[이벤트] 엘다인 사도 출시 기념 우울 성격 모집 이벤트 진행 예정 안내(~1월 28일)",
+      "date": "2026-12-29",
+      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8638606",
+      "board": "진행 이벤트",
+      "startAt": "2026-12-31T11:00:00+09:00",
+      "endAt": "2027-01-28T10:59:00+09:00"
+    },
+    {
+      "id": "8638600",
+      "category": "이벤트",
+      "title": "[이벤트] 신규 스펙타클 카드 뽑기 예정 안내(~1월 14일)",
+      "date": "2026-12-29",
+      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8638600",
+      "board": "진행 이벤트",
+      "startAt": "2026-12-31T11:00:00+09:00",
+      "endAt": "2027-01-14T10:59:00+09:00"
+    },
+    {
+      "id": "8638594",
+      "category": "이벤트",
+      "title": "[이벤트] 신규 픽업 엘다인 사도 모집 진행 예정 안내(~1월 28일)",
+      "date": "2026-12-29",
+      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8638594",
+      "board": "진행 이벤트",
+      "startAt": "2026-12-31T11:00:00+09:00",
+      "endAt": "2027-01-28T10:59:00+09:00"
+    },
+    {
+      "id": "8638581",
+      "category": "이벤트",
+      "title": "[테마극장] <별빛을 받드는 마음> 오픈 예정 안내(~1월 14일)",
+      "date": "2026-12-29",
+      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8638581",
+      "board": "진행 이벤트",
+      "startAt": "2026-12-31T11:00:00+09:00",
+      "endAt": "2027-01-14T10:59:00+09:00"
+    },
     {
       "id": "8635310",
       "category": "쿠폰",
@@ -40,16 +148,6 @@
       "board": "공지사항"
     },
     {
-      "id": "8616990",
-      "category": "점검·업데이트",
-      "title": "[업데이트] 예술의 쩐당 「에피카의 인형극장」 오픈 안내",
-      "date": "2026-12-23",
-      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8616990",
-      "board": "진행 이벤트",
-      "startAt": "2026-12-28T04:00:00+09:00",
-      "endAt": "2026-12-31T10:59:00+09:00"
-    },
-    {
       "id": "8616987",
       "category": "점검·업데이트",
       "title": "[업데이트] 12월 24일(목) 업데이트 예정 내역 안내",
@@ -76,16 +174,6 @@
       "board": "공식 영상"
     },
     {
-      "id": "8613173",
-      "category": "이벤트",
-      "title": "[이벤트] [테마 사복] 5종 할인&특별 픽업 사도 모집 진행 안내(~12월 31일)",
-      "date": "2026-12-22",
-      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8613173",
-      "board": "진행 이벤트",
-      "startAt": "2026-12-24T11:00:00+09:00",
-      "endAt": "2026-12-31T10:59:00+09:00"
-    },
-    {
       "id": "8609745",
       "category": "점검·업데이트",
       "title": "[개발자 노트] 12월 개발자 노트",
@@ -100,90 +188,6 @@
       "date": "2026-12-17",
       "url": "https://game.naver.com/lounge/Trickcal/board/detail/8595520",
       "board": "공지사항"
-    },
-    {
-      "id": "8591007",
-      "category": "점검·업데이트",
-      "title": "[업데이트] 주말 콘텐츠 「놀이터」 정규 시즌 오픈 안내",
-      "date": "2026-12-16",
-      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8591007",
-      "board": "업데이트",
-      "startAt": "2026-12-18T12:00:00+09:00",
-      "endAt": "2026-12-21T03:59:00+09:00"
-    },
-    {
-      "id": "8591002",
-      "category": "점검·업데이트",
-      "title": "[업데이트] 12월 17일(목) 업데이트 예정 내역 안내",
-      "date": "2026-12-16",
-      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8591002",
-      "board": "업데이트",
-      "startAt": "2026-12-17T11:00:00+09:00",
-      "endAt": "2026-12-31T10:59:00+09:00"
-    },
-    {
-      "id": "8590992",
-      "category": "점검·업데이트",
-      "title": "[점검] 12월 17일(목) 정기점검 예정 안내(완료)",
-      "date": "2026-12-16",
-      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8590992",
-      "board": "공지사항"
-    },
-    {
-      "id": "8586697",
-      "category": "이벤트",
-      "title": "[테마극장] 신규 테마극장 🎬 <마음 다른 흑백의 간극>",
-      "date": "2026-12-15",
-      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8586697",
-      "board": "테마극장 PV"
-    },
-    {
-      "id": "8586674",
-      "category": "이벤트",
-      "title": "[이벤트] 트릭컬과 함께 연말 보내기!(~1월 1일)(수정)",
-      "date": "2026-12-15",
-      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8586674",
-      "board": "진행 이벤트"
-    },
-    {
-      "id": "8586670",
-      "category": "이벤트",
-      "title": "[이벤트] 특별 7일 미션 이벤트 진행 예정 안내(~12월 31일)",
-      "date": "2026-12-15",
-      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8586670",
-      "board": "진행 이벤트",
-      "startAt": "2026-12-17T11:00:00+09:00",
-      "endAt": "2026-12-31T10:59:00+09:00"
-    },
-    {
-      "id": "8586668",
-      "category": "이벤트",
-      "title": "[이벤트] 신규 스펙타클 카드 뽑기 예정 안내(~12월 31일)",
-      "date": "2026-12-15",
-      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8586668",
-      "board": "진행 이벤트",
-      "startAt": "2026-12-17T11:00:00+09:00",
-      "endAt": "2026-12-31T10:59:00+09:00"
-    },
-    {
-      "id": "8586653",
-      "category": "이벤트",
-      "title": "[이벤트] 신규 픽업 사도 모집 진행 예정 안내(~12월 31일)(수정)",
-      "date": "2026-12-15",
-      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8586653",
-      "board": "진행 이벤트",
-      "startAt": "2026-12-17T11:00:00+09:00",
-      "endAt": "2026-12-31T10:59:00+09:00"
-    },
-    {
-      "id": "8586648",
-      "category": "이벤트",
-      "title": "[테마극장] <마음 다른 흑백의 간극> 오픈 예정 안내(~12월 31일)",
-      "date": "2026-12-15",
-      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8586648",
-      "board": "진행 이벤트",
-      "startAt": "2026-12-17T11:00:00+09:00",
-      "endAt": "2026-12-31T10:59:00+09:00"
     }
   ],
   "coupons": [
