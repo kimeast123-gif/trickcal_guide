@@ -1,8 +1,26 @@
 {
-  "generatedAt": "2026-12-29T10:43:36.250Z",
+  "generatedAt": "2026-12-30T07:06:00.587Z",
   "version": 1,
   "source": "naver-game-lounge",
   "notices": [
+    {
+      "id": "8641819",
+      "category": "이벤트",
+      "title": "[이벤트] 구글 플레이 포인트 x8 부스트 이벤트 안내",
+      "date": "2026-12-30",
+      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8641819",
+      "board": "진행 이벤트"
+    },
+    {
+      "id": "8641815",
+      "category": "이벤트",
+      "title": "[이벤트] 아이시움 라운지 아르엘맞이 특별 이벤트 진행 예정 안내(~1월 28일)",
+      "date": "2026-12-30",
+      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8641815",
+      "board": "진행 이벤트",
+      "startAt": "2026-12-31T11:00:00+09:00",
+      "endAt": "2027-01-28T10:59:00+09:00"
+    },
     {
       "id": "8638623",
       "category": "이벤트",
@@ -87,26 +105,6 @@
       "title": "[이벤트] 신규 스펙타클 카드 뽑기 예정 안내(~1월 14일)",
       "date": "2026-12-29",
       "url": "https://game.naver.com/lounge/Trickcal/board/detail/8638600",
-      "board": "진행 이벤트",
-      "startAt": "2026-12-31T11:00:00+09:00",
-      "endAt": "2027-01-14T10:59:00+09:00"
-    },
-    {
-      "id": "8638594",
-      "category": "이벤트",
-      "title": "[이벤트] 신규 픽업 엘다인 사도 모집 진행 예정 안내(~1월 28일)",
-      "date": "2026-12-29",
-      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8638594",
-      "board": "진행 이벤트",
-      "startAt": "2026-12-31T11:00:00+09:00",
-      "endAt": "2027-01-28T10:59:00+09:00"
-    },
-    {
-      "id": "8638581",
-      "category": "이벤트",
-      "title": "[테마극장] <별빛을 받드는 마음> 오픈 예정 안내(~1월 14일)",
-      "date": "2026-12-29",
-      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8638581",
       "board": "진행 이벤트",
       "startAt": "2026-12-31T11:00:00+09:00",
       "endAt": "2027-01-14T10:59:00+09:00"
