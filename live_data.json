@@ -1,8 +1,36 @@
 {
-  "generatedAt": "2026-12-30T07:06:00.587Z",
+  "generatedAt": "2026-12-30T14:59:53.906Z",
   "version": 1,
   "source": "naver-game-lounge",
   "notices": [
+    {
+      "id": "8642235",
+      "category": "점검·업데이트",
+      "title": "[업데이트] 주말 콘텐츠「Tasty Table Time」 정규 시즌 오픈 안내",
+      "date": "2026-12-30",
+      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8642235",
+      "board": "업데이트",
+      "startAt": "2027-01-01T12:00:00+09:00",
+      "endAt": "2027-01-04T04:00:00+09:00"
+    },
+    {
+      "id": "8642228",
+      "category": "점검·업데이트",
+      "title": "[업데이트] 12월 31일(목) 업데이트 예정 내역 안내",
+      "date": "2026-12-30",
+      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8642228",
+      "board": "업데이트",
+      "startAt": "2026-12-31T11:00:00+09:00",
+      "endAt": "2027-01-14T10:59:00+09:00"
+    },
+    {
+      "id": "8642215",
+      "category": "점검·업데이트",
+      "title": "[점검] 12월 31일(목) 정기점검 예정 안내",
+      "date": "2026-12-30",
+      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8642215",
+      "board": "공지사항"
+    },
     {
       "id": "8641819",
       "category": "이벤트",
@@ -161,30 +189,6 @@
       "title": "[점검] 12월 24일(목) 정기점검 예정 안내(완료)(추가)",
       "date": "2026-12-23",
       "url": "https://game.naver.com/lounge/Trickcal/board/detail/8616966",
-      "board": "공지사항"
-    },
-    {
-      "id": "8613201",
-      "category": "점검·업데이트",
-      "title": "[업데이트PV] 신규 사복 업데이트 안내 PV - 고요한 밤, 비장한 소탕!",
-      "date": "2026-12-22",
-      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8613201",
-      "board": "공식 영상"
-    },
-    {
-      "id": "8609745",
-      "category": "점검·업데이트",
-      "title": "[개발자 노트] 12월 개발자 노트",
-      "date": "2026-12-21",
-      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8609745",
-      "board": "개발자 노트"
-    },
-    {
-      "id": "8595520",
-      "category": "공지",
-      "title": "[안내] 12월 17일(목) 확인된 문제 현상 안내(수정)",
-      "date": "2026-12-17",
-      "url": "https://game.naver.com/lounge/Trickcal/board/detail/8595520",
       "board": "공지사항"
     }
   ],
