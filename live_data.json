@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-31T09:14:14.366Z",
+  "generatedAt": "2026-12-31T17:27:57.790Z",
   "version": 1,
   "source": "naver-game-lounge",
   "notices": [
     {
       "id": "8645951",
       "category": "공지",
-      "title": "[안내] 12월 31일(목) 확인된 문제 현상 안내",
+      "title": "[안내] 12월 31일(목) 확인된 문제 현상 안내(추가)",
       "date": "2026-12-31",
       "url": "https://game.naver.com/lounge/Trickcal/board/detail/8645951",
       "board": "공지사항"
@@ -200,14 +200,6 @@
       "expiresAt": "2027-01-14T10:59:00+09:00",
       "periodLabel": "~01/14 10:59",
       "sourceUrl": "https://game.naver.com/lounge/Trickcal/board/detail/8635310"
-    },
-    {
-      "code": "SANTACUAYO",
-      "reward": "크리스마스의 온기 이름 꾸미기 + 딥다크 초콜릿 아이스크림 1개 + 해적 만화 고기 구이 1개 + 1급 비밀의 포도주스 1개 + 머스크 멜론 보코치니 1개 + 악령 푸딩 1개 + ",
-      "desc": "[쿠폰] 크리스마스 기념 쿠폰 안내(~12월 31일)",
-      "expiresAt": "2026-12-31T23:59:00+09:00",
-      "periodLabel": "~12/31 23:59",
-      "sourceUrl": "https://game.naver.com/lounge/Trickcal/board/detail/8626031"
     }
   ],
   "events": [],
